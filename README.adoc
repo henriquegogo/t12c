@@ -1,0 +1,35 @@
+Terminal 12-C
+=============
+A terminal emulator for the *HP-12C* calculator.
+
+How to build and run
+--------------------
+[source, bash]
+$ make
+$ ./t12c
+
+Usage
+-----
+The usage is intuitive for *HP-12C* users.
+Numbers fills the x register and there's some key bindings for button functions.
+
+....
+Terminal 12-C
+
+LSTx = 0.000                n   = 0.000               
+t    = 0.000                i   = 0.000               
+z    = 0.000                PV  = 0.000               
+y    = 0.000                PMT = 0.000               
+x    = 0.000                FV  = 0.000               
+
+n        i       PV      pMT     FV      CHS
+y^x      1/X     %T      A%      %       EEX
+R/S      SST     r↓      x↔y     CLx ⌫   ENTER / LSTx
+....
+
+Key bindings are in bold, but basically is the first letter of the button
+(except some exceptions).
+
+License
+-------
+MIT
